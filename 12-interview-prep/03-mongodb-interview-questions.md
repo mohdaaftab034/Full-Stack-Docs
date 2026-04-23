@@ -1,4 +1,4 @@
-﻿# 03 MongoDB and Mongoose Interview Questions (40+)
+# 03 MongoDB and Mongoose Interview Questions (40+)
 
 ## Diagram
 ```mermaid
@@ -132,14 +132,16 @@ flowchart LR
 ### Q42
 **Answer:** MongoDB stores flexible documents, and Mongoose adds schema rules and helpers.
 
-## 📝 Quick Revision
-- Practice concise explanations.
-- Focus on fundamentals first.
-- Use examples while answering.
-- Revise daily.
-- Stay consistent.
-
-## 🎯 Interview Questions
+## Theory Revision
+- Core idea: this topic defines the conceptual boundary between incoming requests, application logic, and outgoing responses.
+- Mental model: treat each backend unit as a contract with inputs, processing rules, side effects, and deterministic outputs.
+- System behavior: reliability comes from explicit validation, predictable control flow, and consistent error semantics.
+- Data integrity: correctness is preserved when business rules are enforced before persistence and before response serialization.
+- Performance perspective: scalable systems reduce blocking operations, isolate expensive tasks, and manage I/O efficiently.
+- Security perspective: trust boundaries must be explicit, and every external input should be assumed untrusted by default.
+- Design trade-off: simplicity accelerates development, while abstraction and modularity improve long-term maintainability.
+- Interview framing: explain not only what the concept does, but why it exists, what problem it solves, and what fails when it is ignored.
+## Interview Questions
 1. How do you improve interview answers?
    - Practice with real code and short explanations.
 2. What should beginners focus on first?

@@ -1,6 +1,6 @@
-﻿# 03 Blog API
+# 03 Blog API
 
-You just built your first API! 🎉
+You just built your first API!
 
 ## 1. Project overview
 We build a complete Blog API backend with authentication, CRUD, validation, and clean structure. Don't worry, this will make sense!
@@ -15,15 +15,15 @@ We build a complete Blog API backend with authentication, CRUD, validation, and 
 ## 3. Full folder structure
 ```txt
 src/
-├── config/
-├── controllers/
-├── middleware/
-├── models/
-├── routes/
-├── services/
-├── utils/
-├── app.js
-└── server.js
++-- config/
++-- controllers/
++-- middleware/
++-- models/
++-- routes/
++-- services/
++-- utils/
++-- app.js
++-- server.js
 ```
 
 ## 4. Database schema design
@@ -82,14 +82,16 @@ mongoose.connect(process.env.MONGODB_URI).then(()=>app.listen(PORT,()=>console.l
 - Add email verification
 - Add tests with Jest and Supertest
 
-## 📝 Quick Revision
-- We covered complete auth + CRUD API structure.
-- We used validation and try/catch with async routes.
-- We used JWT middleware to protect routes.
-- We returned consistent API responses.
-- We included run and extension steps.
-
-## 🎯 Interview Questions
+## Theory Revision
+- Core idea: this topic defines the conceptual boundary between incoming requests, application logic, and outgoing responses.
+- Mental model: treat each backend unit as a contract with inputs, processing rules, side effects, and deterministic outputs.
+- System behavior: reliability comes from explicit validation, predictable control flow, and consistent error semantics.
+- Data integrity: correctness is preserved when business rules are enforced before persistence and before response serialization.
+- Performance perspective: scalable systems reduce blocking operations, isolate expensive tasks, and manage I/O efficiently.
+- Security perspective: trust boundaries must be explicit, and every external input should be assumed untrusted by default.
+- Design trade-off: simplicity accelerates development, while abstraction and modularity improve long-term maintainability.
+- Interview framing: explain not only what the concept does, but why it exists, what problem it solves, and what fails when it is ignored.
+## Interview Questions
 1. Why split code into routes/controllers/models?
    - Better readability and maintainability.
 2. Why hash passwords?

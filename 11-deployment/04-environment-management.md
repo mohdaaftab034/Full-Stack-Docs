@@ -1,17 +1,17 @@
-﻿# 04 Environment Management
+# 04 Environment Management
 
-## 🔍 What is it?
+## What is it?
 Environment management keeps dev, stage, and prod configs organized and secure.
 
-## 🤔 Why do we need it?
+## Why do we need it?
 - It solves a real backend problem we face in daily API development.
 - It makes code easier to scale and maintain as projects grow.
 - Don't worry, this will make sense!
 
-## 🏠 Real-life analogy
+## Real-life analogy
 Think about a restaurant: request comes in, work is processed in the kitchen, and response goes back to the customer. This concept explains one important part of that flow.
 
-## ⚙ How does it work?
+## How does it work?
 1. Client sends request.
 2. Server receives and validates data.
 3. Logic runs safely.
@@ -32,7 +32,7 @@ flowchart LR
  E --> F[JSON Response]
 ```
 
-## 💻 Code Example
+## Code Example
 ### Wrong approach
 ```js
 // WRONG: no validation and no try/catch
@@ -99,37 +99,39 @@ Expected API response:
 { "success": true, "data": { "id": 1, "name": "Alice" }, "message": "Created successfully" }
 ```
 
-## 🔴 Common Mistakes
+## Common Mistakes
 - Skipping validation.
 - Forgetting try/catch in async functions.
 - Returning inconsistent response JSON.
 
-## ✅ Best Practices
+## Best Practices
 - Use async/await everywhere.
 - Validate input before database operations.
 - Use dotenv and never hardcode secrets.
 - Keep response shape: { success, data, message }.
 
-## 🧠 When to use it?
+## When to use it?
 Use this concept in real APIs where reliability, readability, and scalability matter.
 
-## 🔗 Related concepts
+## Related concepts
 - [07-advanced-topics/01-environment-variables.md](../07-advanced-topics/01-environment-variables.md)
 
-## 💡 Pro Tips
+## Pro Tips
 - Build and test one small endpoint first, then scale.
 
-## ⚠ Watch Out!
+## Watch Out
 Never trust user input directly.
 
-## 📝 Quick Revision
-- We defined the concept simply.
-- We explained the real problem it solves.
-- We used a diagram for visual understanding.
-- We compared wrong vs correct code.
-- We ended with practical guidance.
-
-## 🎯 Interview Questions
+## Theory Revision
+- Core idea: this topic defines the conceptual boundary between incoming requests, application logic, and outgoing responses.
+- Mental model: treat each backend unit as a contract with inputs, processing rules, side effects, and deterministic outputs.
+- System behavior: reliability comes from explicit validation, predictable control flow, and consistent error semantics.
+- Data integrity: correctness is preserved when business rules are enforced before persistence and before response serialization.
+- Performance perspective: scalable systems reduce blocking operations, isolate expensive tasks, and manage I/O efficiently.
+- Security perspective: trust boundaries must be explicit, and every external input should be assumed untrusted by default.
+- Design trade-off: simplicity accelerates development, while abstraction and modularity improve long-term maintainability.
+- Interview framing: explain not only what the concept does, but why it exists, what problem it solves, and what fails when it is ignored.
+## Interview Questions
 1. Why is this concept important in backend development?
    - It makes apps more reliable and easier to maintain.
 2. Why validate input before DB operations?
